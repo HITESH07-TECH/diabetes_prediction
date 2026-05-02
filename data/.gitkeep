@@ -1,0 +1,6 @@
+# This directory will contain:
+# - raw_diabetes_data.csv: Original dataset
+# - processed_data.csv: Cleaned and preprocessed data
+# - train_data.csv: Training set
+# - test_data.csv: Testing set
+# - feature_descriptions.txt: Documentation of features

@@ -1,0 +1,6 @@
+# This directory will contain:
+# - diabetes_model.pkl: Trained prediction model
+# - model_metadata.json: Model configuration and performance metrics
+# - feature_importance.json: Feature importance scores
+# - scaler.pkl: Fitted feature scaler
+# - model_explanations/: Folder for XAI model explanations
